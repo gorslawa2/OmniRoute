@@ -27,7 +27,8 @@ Environment=PORT=20128
 Environment=DASHBOARD_PORT=20128
 Environment=API_PORT=20129
 Environment=API_HOST=0.0.0.0
-Environment=REDIS_URL=redis://redis:6379
+# Environment=REDIS_URL=redis://redis:6379
+Environment=REDIS_URL=redis://omniroute-redis:6379
 Environment=JWT_SECRET=change-me-to-a-random-base64-string
 Environment=API_KEY_SECRET=change-me-to-a-random-base64-string
 Environment=INITIAL_PASSWORD=change-me-to-a-random-hex-string

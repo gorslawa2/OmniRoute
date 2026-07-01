@@ -8,7 +8,7 @@ Image=docker.io/redis:7-alpine
 ContainerName=omniroute-redis
 
 Network=omniroute.network
-NetworkAlias=redis
+# NetworkAlias=redis
 
 Volume=omniroute-redis.volume:/data
 
